@@ -264,7 +264,9 @@ header a {
 }
 
 .nombre {
+    display: flex;
     margin-bottom: 15px;
+    gap: 30px;
 
 
 }
@@ -288,6 +290,7 @@ footer {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     margin-bottom: 40px;
+
 
 }
 
