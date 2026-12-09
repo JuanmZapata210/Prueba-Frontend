@@ -211,11 +211,13 @@ header a {
     grid-template-columns: 1fr 1fr;
     gap: 3rem;
 }
-.preguntas h2{
+
+.preguntas h2 {
     font-weight: bold;
     font-size: 40px;
 }
-.preguntas p{
+
+.preguntas p {
     color: var(--color-muted);
 }
 
@@ -226,33 +228,161 @@ header a {
     flex-direction: column;
     gap: 16px;
 }
-.preguntasAyuda{
+
+.preguntasAyuda {
     display: grid;
     gap: 10px;
     width: 650px;
     margin: auto;
 }
-.preguntasAyuda form{
+
+.preguntasAyuda form {
     justify-self: start;
 }
-@media (min-width: 324px) and (max-width: 500px) {
-    body {
-        font-size: 12px;
-        display: flex;
-        flex-direction: column;
-        text-align: center;
-        flex-wrap: wrap;
+
+#testimonios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+#testimonios h2 {
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 50px;
+
+}
+
+.carrusel {
+    border: 1px solid;
+    padding: 60px;
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border-radius: 15px;
+}
+
+.nombre {
+    margin-bottom: 15px;
+
+
+}
+
+.carrusel input[type="radio"],
+.carrusel .slide {
+    display: none;
+}
+
+/* 2. Muestra ÚNICAMENTE el slide que esté marcado */
+#slide-1:checked~.s1,
+#slide-2:checked~.s2,
+#slide-3:checked~.s3,
+#slide-4:checked~.s4 {
+    display: flex;
+}
+
+footer {
+    border-top: 1px solid var(--color-text);
+    padding: 0 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin-bottom: 40px;
+
+}
+
+@media (max-width: 1200px) {
+    #nosotros,
+    #servicios,
+    .preguntas {
+        grid-template-columns: 1fr;
+        padding: 30px 40px;
+        gap: 2.5rem;
     }
 
+    .nosotross,
+    .serviciosParrafo,
+    #servicios ul,
+    .preguntasFrecuentes,
+    .preguntasAyuda {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    #nosotros img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+}
+
+@media (max-width: 600px) {
     header nav {
-        display: flex;
-        justify-content: center;
-        align-items: center;
+        padding: 1.5rem;
         flex-direction: column;
+        align-items: center;
+        gap: 1rem;
     }
 
     header ul {
         gap: 15px;
-        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        margin-top: 50px;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .form-correo {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        border-radius: 20px;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .form-correo input {
+        width: 100%;
+        text-align: center;
+        padding: 8px;
+    }
+
+    #nosotros,
+    #servicios,
+    .preguntas {
+        margin-top: 60px;
+        padding: 20px;
+    }
+
+    .nosotross h2,
+    .serviciosParrafo h2,
+    .preguntas h2,
+    #testimonios h2 {
+        font-size: 28px;
+    }
+
+    .nosotross a,
+    .preguntasAyuda form {
+        text-align: center;
+    }
+
+    .iconsTexto {
+        justify-content: start;
+        text-align: left;
+    }
+
+    #testimonios {
+        margin-top: 60px;
+        margin-bottom: 60px;
+        padding: 0 20px;
+        text-align: center;
+    }
+    .carrusel {
+        width: 100%;
+        padding: 25px;
     }
 }
