@@ -31,10 +31,10 @@
                 <a href="#servicios">
                     <li>Servicios</li>
                 </a>
-                <a href="">
+                <a href="#preguntas">
                     <li>Preguntas</li>
                 </a>
-                <a href="">
+                <a href="#testimonios">
                     <li>Testimonios</li>
                 </a>
             </ul>
@@ -103,7 +103,7 @@
         </section>
 
         <!--Preguntas frecuentes-->
-        <section class="preguntas">
+        <section id="preguntas" class="preguntas">
             <div class="preguntasFrecuentes">
                 <h2>Preguntas Frecuentes</h2>
                 <p>¿Cómo me registro en el servicio?</p>
@@ -120,7 +120,74 @@
                 </form>
             </div>
         </section>
+
+        <!--Testimonios-->
+        <section id="testimonios">
+            <h2>Lo que dicen nuestros clientes</h2>
+            <div class="carrusel">
+                <input type="radio" name="carrusel" id="slide-1" checked />
+                <input type="radio" name="carrusel" id="slide-2" />
+                <input type="radio" name="carrusel" id="slide-3" />
+                <input type="radio" name="carrusel" id="slide-4" />
+                <article class="slide s1">
+                    <div>
+                        <img src="src/assets/courthouse.png" alt="Sede Judicial" />
+                        <div>
+                            <div class="nombre">
+                                <h3>Amelia Ortiz,</h3>
+                                <p>Gerente general </p>
+
+                            </div>
+
+                            <p><small>Encontraron en una semana problemas que
+                                    llevábamos meses sin ver. El reporte fue clarísimo.</small></p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <label for="slide-2" class="cursor-pointer">&gt;</label>
+                    </div>
+                </article>
+                <article class="slide s2">
+                    <div>
+                        <img src="src/assets/courthouse.png" alt="Sede Judicial" />
+                        <div>
+                            <div class="nombre">
+                                <h3>Jacobo Restrepo</h3>
+                                <p>CTO</p>
+
+                            </div>
+
+                            <p><small>Su revisión nos ayudó a lanzar la nueva versión sin incidentes.Ahora auditamos
+                                    cada trimestre</small></p>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="slide-3" class="cursor-pointer">&gt;</label>
+                    </div>
+                </article>
+                <article class="slide s3">
+                    <div>
+                        <img src="src/assets/courthouse.png" alt="Sede Judicial" />
+                        <div>
+                            <div class="nombre">
+                                <h3>Mariana Quintero</h3>
+                                <p>Líder de producto</p>
+                            </div>
+                            <p><small>Por fin un reporte técnico que todo el equipo
+                                    entiende. Las prioridades quedaron claras desde el día uno.</small></p>
+                        </div>
+                    </div>
+                    <div class="flex items-center">
+                        <label for="slide-1" class="cursor-pointer">&gt;</label>
+                    </div>
+                </article>
+        </section>
     </main>
+    <footer>
+        <p>© 2026 Valhalla.</p>
+        <p>Todos los derechos reservados.</p>
+        <p>Nosotros · Servicios</p>
+    </footer>
 </body>
 
 </html>
